@@ -1,2 +1,4 @@
-# Randi
-Operating system which control Bluetooth device 
+#include><iostream
+function main() {
+count<<"Responding to Bluetooth device"<<count
+}
